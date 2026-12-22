@@ -7,7 +7,7 @@ Source of [ishaan-jain-ai.github.io](https://ishaan-jain-ai.github.io): plain HT
 - `about/`: short bio, career, tools, community
 - `now/`: what I'm working on now (update the date when you edit it)
 - `llm-judge-ties/`: the write-up of [wrong-winner](https://github.com/ishaan-jain-ai/wrong-winner); its charts come from that repo's `results/phase2/figures`
-- `assets/style.css`: one stylesheet for every page; a light-only "blueprint" theme (blue-grey grid paper, navy text, cobalt accent, notebook-style [n] section labels, a mono results readout on the home page), IBM Plex Sans and Plex Mono from Google Fonts
+- `assets/style.css`: one stylesheet for every page; a light-only "blueprint" theme (blue-grey grid paper, navy text, cobalt accent, notebook-style [n] section labels), IBM Plex Sans and Plex Mono from Google Fonts
 - `assets/check.js`: the judge-only rule from wrong-winner's `checker.py`, ported to the browser (matched the Python CLI on 54 test cases)
 - `assets/more-items.js`: the clickable finding on the home page; numbers from wrong-winner's `results/phase2/analysis/summary.csv`
 - `404.html`, `sitemap.xml`, `robots.txt`
